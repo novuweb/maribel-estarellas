@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fisioterapia Maribel Estarellas | Terapia Manual · Sa Pobla, Mallorca</title>
+  <meta name="description" content="Fisioterapia especializada en Sa Pobla, Mallorca. Terapia manual, rehabilitación y más de 20 años de experiencia con Maribel Estarellas. Pide cita ahora." />
+  <link rel="canonical" href="https://fisioterapiamaribelestarellas.es/" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fisioterapia Maribel Estarellas | Sa Pobla, Mallorca" />
+  <meta property="og:description" content="Terapia manual especializada con más de 20 años de experiencia en Sa Pobla, Mallorca." />
+  <meta property="og:image" content="hero.jpg" />
+  <meta property="og:url" content="https://fisioterapiamaribelestarellas.es/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fisioterapia Maribel Estarellas | Sa Pobla" />
+  <meta name="twitter:description" content="Terapia manual especializada con más de 20 años de experiencia en Sa Pobla, Mallorca." />
+  <link rel="icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physiotherapy",
+    "name": "Fisioterapia Maribel Estarellas",
+    "description": "Clínica de fisioterapia especializada en terapia manual en Sa Pobla, Mallorca. Más de 20 años de experiencia.",
+    "telephone": "+34620977365",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ronda Sud, 17",
+      "addressLocality": "Sa Pobla",
+      "postalCode": "07420",
+      "addressRegion": "Mallorca",
+      "addressCountry": "ES"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": "39.7667", "longitude": "3.0167" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday"], "opens": "09:30", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday","Thursday"], "opens": "09:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:30", "closes": "18:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/fisioterapiamaribelestarellas"],
+    "priceRange": "€€",
+    "image": "hero.jpg"
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --negro:   #1A1A1A;
+      --beige:   #D4AF9F;
+      --beige-lt:#dfc0b3;
+      --blanco:  #FFFFFF;
+      --fondo:   #FAF9F7;
+      --gris:    #666666;
+      --gris-lt: #f2f0ed;
+      --radius:  12px;
+      --tr:      .3s ease;
+      --shadow:  0 2px 24px rgba(26,26,26,.07);
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Lato', sans-serif; background: var(--blanco); color: var(--negro); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .skip-link { position: absolute; top: -40px; left: 0; background: var(--negro); color: #fff; padding: 8px 16px; z-index: 9999; font-size: .875rem; transition: top .2s; }
+    .skip-link:focus { top: 0; }
+
+    /* ══════════════════════════════
+       NAVBAR
+    ══════════════════════════════ */
+    .nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--blanco); border-bottom: 1px solid transparent;
+      transition: box-shadow var(--tr), border-color var(--tr);
+      padding: 0 clamp(16px, 4vw, 52px);
+    }
+    .nav.scrolled { box-shadow: 0 2px 24px rgba(26,26,26,.09); border-color: rgba(212,175,159,.25); }
+
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 76px; max-width: 1280px; margin-inline: auto;
+    }
+
+    .nav-brand { display: flex; align-items: center; gap: 12px; }
+    .nav-brand img { height: 44px; width: auto; }
+    .nav-brand-text .name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(.85rem, 1.5vw, 1.15rem);
+      font-weight: 600; color: var(--negro); letter-spacing: .02em; line-height: 1.2;
+    }
+    .nav-brand-text .sub { font-size: 11px; color: var(--gris); letter-spacing: .07em; text-transform: uppercase; margin-top: 2px; }
+
+    .nav-links { display: flex; list-style: none; gap: 30px; align-items: center; }
+    .nav-links a { font-size: 14px; color: var(--negro); font-weight: 400; transition: color var(--tr); letter-spacing: .02em; }
+    .nav-links a:hover { color: var(--beige); }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--negro); border-radius: 2px; transition: var(--tr); }
+
+    .nav-mobile {
+      display: none; flex-direction: column;
+      background: var(--blanco); border-bottom: 1px solid rgba(212,175,159,.2);
+      position: sticky; top: 76px; z-index: 99;
+    }
+    .nav-mobile a { padding: 14px 24px; font-size: .9rem; border-bottom: 1px solid rgba(26,26,26,.06); transition: color var(--tr); }
+    .nav-mobile a:hover { color: var(--beige); }
+    .nav-mobile.open { display: flex; }
+
+    @media (max-width: 860px) { .nav-links { display: none; } .hamburger { display: flex; } }
+
+    /* ══════════════════════════════
+       HERO — VIDEO BACKGROUND
+    ══════════════════════════════ */
+    .hero {
+      position: relative; height: 100vh; min-height: 600px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute; inset: 0; z-index: 0;
+      background: url('hero.jpg') center/cover no-repeat;
+    }
+    .hero-media video {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: rgba(26,26,26,.48); z-index: 1;
+    }
+
+    .hero-content {
+      position: relative; z-index: 2; padding: 0 24px; max-width: 820px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 500; color: var(--blanco); line-height: 1.1; margin-bottom: 22px;
+      opacity: 0; transform: translateY(30px);
+      animation: fadeUp .9s ease-out .2s forwards;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.25rem); color: rgba(255,255,255,.88);
+      font-weight: 300; margin-bottom: 44px; line-height: 1.65;
+      opacity: 0; transform: translateY(30px);
+      animation: fadeUp .9s ease-out .45s forwards;
+    }
+    .hero-btns {
+      display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+      opacity: 0; transform: translateY(30px);
+      animation: fadeUp .9s ease-out .7s forwards;
+    }
+    .btn-beige {
+      background: var(--beige); color: var(--negro);
+      padding: 16px 40px; border-radius: 50px; font-size: 15px; font-weight: 700;
+      transition: background var(--tr); display: inline-block;
+    }
+    .btn-beige:hover { background: var(--beige-lt); }
+    .btn-outline-w {
+      background: transparent; border: 2px solid rgba(255,255,255,.75); color: var(--blanco);
+      padding: 14px 38px; border-radius: 50px; font-size: 15px; font-weight: 700;
+      transition: background var(--tr); display: inline-block;
+    }
+    .btn-outline-w:hover { background: rgba(255,255,255,.12); }
+
+    @keyframes fadeUp { to { opacity: 1; transform: none; } }
+
+    /* ══════════════════════════════
+       FADE IN SCROLL
+    ══════════════════════════════ */
+    .fi { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+    .fi.vis { opacity: 1; transform: none; }
+    .fi-d1 { transition-delay: .1s; }
+    .fi-d2 { transition-delay: .2s; }
+    .fi-d3 { transition-delay: .3s; }
+
+    /* ══════════════════════════════
+       SEPARADORES
+    ══════════════════════════════ */
+    .sep-wrap { padding: 56px 0 0; display: flex; justify-content: center; }
+    .sep { width: 56px; height: 1px; background: var(--beige); opacity: .55; }
+    .sep-center { text-align: center; }
+
+    /* ══════════════════════════════
+       SECTION COMMONS
+    ══════════════════════════════ */
+    .sec { padding: 100px clamp(20px, 5vw, 56px); }
+    @media (max-width: 768px) { .sec { padding: 64px 20px; } }
+    .max { max-width: 1280px; margin-inline: auto; }
+
+    .sec-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+      font-weight: 500; color: var(--negro); letter-spacing: .02em; line-height: 1.2;
+    }
+    .sec-title-center { text-align: center; margin-bottom: 60px; }
+
+    /* ══════════════════════════════
+       SOBRE MARIBEL
+    ══════════════════════════════ */
+    .sobre { background: var(--fondo); }
+    .sobre-grid {
+      display: grid; grid-template-columns: 1fr 1.15fr; gap: 72px; align-items: center;
+    }
+    @media (max-width: 860px) { .sobre-grid { grid-template-columns: 1fr; gap: 44px; } }
+
+    .sobre-img-wrap { position: relative; }
+    .sobre-img {
+      width: 100%; height: 560px; object-fit: cover; object-position: center top;
+      border-radius: var(--radius); box-shadow: 0 8px 48px rgba(26,26,26,.12);
+    }
+    @media (max-width: 860px) { .sobre-img { height: 420px; } }
+
+    .sobre-tag {
+      display: inline-block;
+      background: var(--beige); color: var(--negro);
+      font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      padding: 6px 16px; border-radius: 50px; margin-bottom: 20px;
+    }
+    .sobre .sec-title { margin-bottom: 10px; }
+    .sobre-role { font-size: 17px; color: var(--beige); font-weight: 300; margin-bottom: 28px; letter-spacing: .02em; }
+    .sobre-text { font-size: 16px; color: var(--gris); line-height: 1.85; }
+    .sobre-stats {
+      display: flex; gap: 32px; margin-top: 36px; flex-wrap: wrap;
+    }
+    .stat { border-left: 3px solid var(--beige); padding-left: 16px; }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 600; color: var(--negro); line-height: 1;
+    }
+    .stat-label { font-size: 13px; color: var(--gris); margin-top: 4px; }
+
+    /* ══════════════════════════════
+       ESPECIALIDADES
+    ══════════════════════════════ */
+    .especialidades { background: var(--blanco); }
+    .esp-layout {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
+    }
+    @media (max-width: 860px) { .esp-layout { grid-template-columns: 1fr; gap: 40px; } }
+
+    .esp-img {
+      width: 100%; height: 520px; object-fit: cover;
+      border-radius: var(--radius); box-shadow: 0 8px 48px rgba(26,26,26,.12);
+    }
+    @media (max-width: 860px) { .esp-img { height: 300px; } }
+
+    .esp-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+    .esp-item {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 14px 0; border-bottom: 1px solid rgba(212,175,159,.18);
+      transition: background var(--tr);
+    }
+    .esp-item:first-child { padding-top: 0; }
+    .esp-item:last-child { border-bottom: none; }
+    .esp-ico { font-size: 1.3rem; flex-shrink: 0; margin-top: 1px; }
+    .esp-txt h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: var(--negro); margin-bottom: 3px; }
+    .esp-txt p { font-size: 13px; color: var(--gris); line-height: 1.55; }
+
+    /* ══════════════════════════════
+       CONDICIONES
+    ══════════════════════════════ */
+    .condiciones { background: var(--fondo); }
+    .cond-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    @media (max-width: 768px) { .cond-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .cond-grid { grid-template-columns: 1fr; } }
+
+    .cond-card {
+      background: var(--blanco); border-radius: var(--radius); padding: 28px 24px;
+      box-shadow: var(--shadow); border-top: 3px solid var(--beige);
+      transition: box-shadow var(--tr), transform var(--tr);
+    }
+    .cond-card:hover { box-shadow: 0 8px 32px rgba(26,26,26,.1); transform: translateY(-2px); }
+    .cond-icon { font-size: 1.6rem; margin-bottom: 12px; }
+    .cond-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--negro); margin-bottom: 8px; }
+    .cond-card p { font-size: 13px; color: var(--gris); line-height: 1.6; }
+
+    /* ══════════════════════════════
+       RESEÑAS — CARRUSEL INFINITO
+    ══════════════════════════════ */
+    .resenas { background: var(--blanco); overflow: hidden; }
+    .resenas .sec-title-center { margin-bottom: 48px; }
+
+    .carousel-outer { overflow: hidden; }
+    .carousel-track {
+      display: flex; gap: 24px;
+      animation: scroll-left 55s linear infinite;
+      width: max-content;
+    }
+    .carousel-outer:hover .carousel-track { animation-play-state: paused; }
+
+    @keyframes scroll-left {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .res-card {
+      background: var(--blanco); border-radius: var(--radius); padding: 30px 28px;
+      box-shadow: var(--shadow); width: 340px; flex-shrink: 0;
+      border: 1px solid rgba(212,175,159,.18);
+      transition: box-shadow var(--tr);
+    }
+    .res-card:hover { box-shadow: 0 6px 32px rgba(26,26,26,.1); }
+    .res-nombre { font-weight: 700; font-size: 15px; color: var(--negro); margin-bottom: 6px; }
+    .res-stars { color: var(--beige); font-size: 1.05rem; letter-spacing: 2px; margin-bottom: 14px; }
+    .res-text { font-size: 14px; color: var(--gris); line-height: 1.65; font-style: italic; }
+
+    /* ══════════════════════════════
+       PROCESO
+    ══════════════════════════════ */
+    .proceso { background: var(--negro); }
+    .proceso .sec-title { color: var(--blanco); text-align: center; margin-bottom: 64px; }
+
+    .proceso-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+      position: relative; max-width: 1100px; margin-inline: auto;
+    }
+    @media (max-width: 860px) { .proceso-grid { grid-template-columns: 1fr 1fr; gap: 32px 0; } }
+    @media (max-width: 480px) { .proceso-grid { grid-template-columns: 1fr; } }
+
+    /* línea conectora */
+    .proceso-grid::before {
+      content: '';
+      position: absolute; top: 38px; left: calc(12.5%); right: calc(12.5%);
+      height: 1px; background: rgba(212,175,159,.25); z-index: 0;
+    }
+    @media (max-width: 860px) { .proceso-grid::before { display: none; } }
+
+    .paso {
+      text-align: center; padding: 0 20px; position: relative; z-index: 1;
+    }
+    .paso-num {
+      width: 76px; height: 76px; border-radius: 50%;
+      background: var(--negro); border: 2px solid rgba(212,175,159,.4);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; margin: 0 auto 20px;
+      transition: border-color var(--tr);
+    }
+    .paso:hover .paso-num { border-color: var(--beige); }
+    .paso h3 {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600;
+      color: var(--beige); margin-bottom: 10px;
+    }
+    .paso p { font-size: 14px; color: rgba(255,255,255,.6); line-height: 1.65; }
+
+    /* ══════════════════════════════
+       HORARIOS
+    ══════════════════════════════ */
+    .horarios { background: var(--fondo); }
+    .horarios .sec-title-center { margin-bottom: 56px; }
+
+    .hor-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;
+      max-width: 960px; margin-inline: auto;
+    }
+    @media (max-width: 860px) { .hor-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 480px) { .hor-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .hor-card {
+      background: var(--negro); border-radius: var(--radius); padding: 28px 18px;
+      text-align: center; transition: transform var(--tr);
+    }
+    .hor-card:hover { transform: translateY(-3px); }
+    .hor-card.closed { background: #2a2a2a; }
+    .hor-day {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.1rem;
+      color: var(--beige); margin-bottom: 10px;
+    }
+    .hor-horas { font-size: 13px; font-weight: 700; color: var(--blanco); line-height: 1.6; }
+    .hor-closed { font-size: 13px; color: rgba(255,255,255,.35); }
+    .hor-note {
+      text-align: center; margin-top: 28px; font-size: 14px; color: var(--gris);
+      font-style: italic;
+    }
+
+    /* ══════════════════════════════
+       UBICACIÓN
+    ══════════════════════════════ */
+    .ubicacion { background: var(--blanco); }
+    .ubicacion .sec-title { margin-bottom: 10px; }
+    .ubic-sub { font-size: 15px; color: var(--gris); margin-bottom: 8px; }
+    .ubic-dir {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 15px; color: var(--negro); font-weight: 700; margin-bottom: 36px;
+    }
+    .map-wrap { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .map-wrap iframe { width: 100%; height: 420px; border: none; display: block; }
+
+    /* ══════════════════════════════
+       CONTACTO
+    ══════════════════════════════ */
+    .contacto { background: var(--negro); }
+    .contacto .sec-title { color: var(--blanco); text-align: center; margin-bottom: 16px; }
+    .cont-sub { text-align: center; font-size: 18px; color: rgba(255,255,255,.6); font-weight: 300; margin-bottom: 48px; }
+
+    .cont-btns { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+    .cont-btn {
+      display: flex; align-items: center; gap: 10px;
+      padding: 17px 34px; border-radius: 50px; font-size: 15px; font-weight: 700;
+      transition: background var(--tr), color var(--tr), border-color var(--tr); cursor: pointer;
+    }
+    .c-beige { background: var(--beige); color: var(--negro); }
+    .c-beige:hover { background: var(--beige-lt); }
+    .c-white { background: var(--blanco); color: var(--negro); }
+    .c-white:hover { background: var(--beige); }
+    .c-ig { background: transparent; border: 2px solid rgba(255,255,255,.3); color: var(--blanco); }
+    .c-ig:hover { border-color: var(--beige); color: var(--beige); }
+
+    .cont-hor { text-align: center; margin-top: 36px; font-size: 14px; color: rgba(255,255,255,.45); }
+
+    /* ══════════════════════════════
+       FOOTER
+    ══════════════════════════════ */
+    .footer {
+      background: var(--negro); border-top: 1px solid rgba(212,175,159,.2);
+      padding: 52px clamp(20px, 5vw, 56px);
+    }
+    .footer-inner { max-width: 1280px; margin-inline: auto; }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 36px;
+    }
+    @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+    .footer-brand {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+    }
+    .footer-brand img { height: 40px; width: auto; filter: brightness(0) invert(1); opacity: .7; }
+    .footer-brand-name {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600;
+      color: var(--beige); letter-spacing: .02em;
+    }
+    .footer-desc { font-size: 13px; color: rgba(255,255,255,.5); line-height: 1.85; }
+
+    .footer-col h4 {
+      font-size: 12px; font-weight: 700; color: var(--beige);
+      letter-spacing: .12em; text-transform: uppercase; margin-bottom: 16px;
+    }
+    .footer-col p, .footer-col a { font-size: 13px; color: rgba(255,255,255,.55); line-height: 1.9; }
+    .footer-col a:hover { color: var(--beige); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.08); padding-top: 22px;
+      text-align: center;
+    }
+    .footer-bottom p { font-size: 12px; color: rgba(255,255,255,.3); }
+
+    /* ══════════════════════════════
+       WA FLOTANTE
+    ══════════════════════════════ */
+    .wa-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 200;
+      width: 58px; height: 58px; background: #25d366; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,.4); transition: transform var(--tr);
+    }
+    .wa-float:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+
+  <!-- ══ NAVBAR ══ -->
+  <header>
+    <nav class="nav" id="navbar" role="navigation" aria-label="Menú principal">
+      <div class="nav-inner">
+        <a href="#inicio" class="nav-brand" aria-label="Fisioterapia Maribel Estarellas inicio">
+          <img src="logo.png" alt="Logo Fisioterapia Maribel Estarellas" loading="eager" />
+          <div class="nav-brand-text">
+            <div class="name">FISIOTERAPIA MARIBEL ESTARELLAS</div>
+            <div class="sub">Terapia Manual · Sa Pobla, Mallorca</div>
+          </div>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#resenas">Reseñas</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="nav-mobile" id="navMobile" aria-label="Menú móvil">
+      <a href="#inicio">Inicio</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="inicio" aria-label="Inicio">
+      <div class="hero-media">
+        <video autoplay muted loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true">
+          <source src="hero-video.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Tu cuerpo merece expertos</h1>
+        <p class="hero-sub">Terapia manual especializada con más de 20 años de experiencia en Sa Pobla</p>
+        <div class="hero-btns">
+          <a href="#especialidades" class="btn-beige">Ver especialidades</a>
+          <a href="tel:+34620977365" class="btn-outline-w">Llamar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SOBRE MARIBEL ══ -->
+    <section class="sec sobre" id="sobre" aria-labelledby="sobre-title">
+      <div class="max">
+        <div class="sobre-grid">
+          <div class="fi">
+            <img src="sobrenosotros.jpg" alt="Maribel Estarellas, fisioterapeuta especializada en Sa Pobla, Mallorca" class="sobre-img" loading="lazy" />
+          </div>
+          <div class="fi fi-d1">
+            <span class="sobre-tag">Más de 20 años de experiencia</span>
+            <h2 class="sec-title" id="sobre-title">Conoce a Maribel</h2>
+            <p class="sobre-role">Fisioterapeuta · Especialista en Terapia Manual</p>
+            <p class="sobre-text">Maribel Estarellas es una fisioterapeuta con formación en Terapia Manual avanzada y más de 20 años de experiencia en rehabilitación. Se especializa en exploración clínica profunda, movilización articular y técnicas de masaje terapéutico personalizadas. Su enfoque único combina la precisión técnica con un trato humano excepcional, haciendo que cada paciente se sienta escuchado y cuidado.</p>
+            <p class="sobre-text" style="margin-top:18px;">Más allá de tratar síntomas, Maribel educa a sus pacientes sobre prevención y autocuidado. Porque recuperarse es solo el primer paso.</p>
+            <div class="sobre-stats">
+              <div class="stat">
+                <div class="stat-num">+20</div>
+                <div class="stat-label">Años de experiencia</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">5★</div>
+                <div class="stat-label">Valoración en Google</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Recomendada</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ESPECIALIDADES ══ -->
+    <section class="sec especialidades" id="especialidades" aria-labelledby="esp-title">
+      <div class="max">
+        <h2 class="sec-title sec-title-center fi" id="esp-title">Qué Tratamos</h2>
+        <div class="esp-layout">
+          <img src="hero.jpg" alt="Consulta de Fisioterapia Maribel Estarellas en Sa Pobla" class="esp-img fi" loading="lazy" />
+          <ul class="esp-list fi fi-d1" role="list">
+            <li class="esp-item">
+              <span class="esp-ico">🔄</span>
+              <div class="esp-txt"><h3>Terapia Manual</h3><p>Técnicas avanzadas de movilización articular y masaje terapéutico para recuperar movilidad.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">💪</span>
+              <div class="esp-txt"><h3>Rehabilitación Activa</h3><p>Ejercicios personalizados para fortalecer y readaptar al movimiento.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">🧠</span>
+              <div class="esp-txt"><h3>Reeducación Postural</h3><p>Corrige posturas y enseña pautas para prevenir dolores de espalda.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">⚡</span>
+              <div class="esp-txt"><h3>Electroterapia</h3><p>Equipos de última generación: electroestimulación y ultrasonido terapéutico.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">🏃</span>
+              <div class="esp-txt"><h3>Readaptación al Ejercicio</h3><p>Vuelve al deporte o actividad física sin riesgo de recaída.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">🎯</span>
+              <div class="esp-txt"><h3>Control Motor</h3><p>Mejora la estabilidad y eficiencia de tus movimientos.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">🛡️</span>
+              <div class="esp-txt"><h3>Prevención de Lesiones</h3><p>Identifica debilidades y previene futuras lesiones.</p></div>
+            </li>
+            <li class="esp-item">
+              <span class="esp-ico">💆</span>
+              <div class="esp-txt"><h3>Masaje Terapéutico</h3><p>Manos expertas que localizan y tratan puntos problemáticos.</p></div>
+            </li>
+          </ul>
+        </div>
+        <div class="sep-wrap fi"><div class="sep"></div></div>
+      </div>
+    </section>
+
+    <!-- ══ CONDICIONES ══ -->
+    <section class="sec condiciones" id="condiciones" aria-labelledby="cond-title">
+      <div class="max">
+        <h2 class="sec-title sec-title-center fi" id="cond-title">Condiciones que Tratamos</h2>
+        <div class="cond-grid">
+          <article class="cond-card fi">
+            <div class="cond-icon">🔴</div>
+            <h3>Lumbalgia</h3>
+            <p>Dolor de espalda baja crónico o agudo.</p>
+          </article>
+          <article class="cond-card fi fi-d1">
+            <div class="cond-icon">🦴</div>
+            <h3>Contracturas Musculares</h3>
+            <p>Tensión y rigidez muscular persistente.</p>
+          </article>
+          <article class="cond-card fi fi-d2">
+            <div class="cond-icon">👁️</div>
+            <h3>Vértigo</h3>
+            <p>Mareos y desequilibrio tratados con maniobras específicas.</p>
+          </article>
+          <article class="cond-card fi">
+            <div class="cond-icon">🧣</div>
+            <h3>Cervicalgia</h3>
+            <p>Dolor de cuello y problemas cervicales.</p>
+          </article>
+          <article class="cond-card fi fi-d1">
+            <div class="cond-icon">💪</div>
+            <h3>Lesiones de Hombro</h3>
+            <p>Tendinitis, impingement, dolor articular.</p>
+          </article>
+          <article class="cond-card fi fi-d2">
+            <div class="cond-icon">🦵</div>
+            <h3>Dolor Articular</h3>
+            <p>Rodilla, cadera, tobillo y otras articulaciones.</p>
+          </article>
+        </div>
+        <div class="sep-wrap fi"><div class="sep"></div></div>
+      </div>
+    </section>
+
+    <!-- ══ RESEÑAS ══ -->
+    <section class="sec resenas" id="resenas" aria-labelledby="res-title">
+      <div class="max">
+        <h2 class="sec-title sec-title-center fi" id="res-title">Lo que dicen nuestros pacientes</h2>
+      </div>
+      <div class="carousel-outer" aria-label="Reseñas de pacientes">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="res-card"><p class="res-nombre">Cata Torres</p><div class="res-stars">★★★★★</div><p class="res-text">"Soy Andaluza y vivo en Mallorca desde hace cuatro años. Desde que acudí la primera vez por recomendación a la consulta de Maribel se ha convertido en mi fisioterapeuta de referencia. Es una máquina."</p></div>
+          <div class="res-card"><p class="res-nombre">Rosana García</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel es encantadora, me ayudó mucho con mi contractura temporomandibular, casi no podía abrir la boca, sus manos son maravillosas. Totalmente recomendable!!!"</p></div>
+          <div class="res-card"><p class="res-nombre">Judith Marce Pujol</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel sin duda es una gran profesional, llegué a su consulta con una lumbalgia bastante fuerte y con dos sesiones quedé muy aliviada. Aparte de las manipulaciones da buenos consejos para mejorar tu día a día."</p></div>
+          <div class="res-card"><p class="res-nombre">Ana Carmen González</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel es una profesional excelente, muy atenta y con un trato humano excepcional. Desde la primera sesión me sentí en buenas manos y los resultados son realmente notables. 10/10"</p></div>
+          <div class="res-card"><p class="res-nombre">Sandra Galván Merino</p><div class="res-stars">★★★★★</div><p class="res-text">"Recomendada 100% es una profesional, todas las veces que he ido me ha solucionado la dolencia y salido recuperada incluso con vértigo. Transmite paz y energía positiva que de verdad también ayuda."</p></div>
+          <div class="res-card"><p class="res-nombre">Jessica Sepúlveda Ávila</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel es una excelente masajista. El servicio fue excelente, localizó mis puntos y se enfocó en ellos. Me dio muchos consejos al final que fue el plus. Super recomendable 👏"</p></div>
+          <div class="res-card"><p class="res-nombre">Mónica Rueda</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel trata las lesiones, explica las causas y da herramientas para una pronta recuperación. Va más allá de una sesión, sigue en contacto con el paciente tras realizarse."</p></div>
+          <div class="res-card"><p class="res-nombre">Jaime Fuster</p><div class="res-stars">★★★★★</div><p class="res-text">"Muy buena profesional, buen trato, muy simpática. Me ayudó mucho con una lumbalgia. Si la llamas o le mandas un WhatsApp atiende cordialmente."</p></div>
+          <div class="res-card"><p class="res-nombre">Catina Vives</p><div class="res-stars">★★★★★</div><p class="res-text">"Maribel es toda una profesional, me dio la sesión y me explicó ejercicios para hacer en casa para que no me doliera más. Encantada con el resultado."</p></div>
+          <div class="res-card"><p class="res-nombre">Álvaro Rodríguez Valladolid</p><div class="res-stars">★★★★★</div><p class="res-text">"El dinero mejor invertido de toda mi vida. Me miró y me dijo específicamente lo que me pasaba y lo que tenía que hacer para encontrarme bien. Eternamente agradecido. Recomendada al 100%"</p></div>
+          <div class="res-card"><p class="res-nombre">Alba Martin</p><div class="res-stars">★★★★★</div><p class="res-text">"Una gran profesional, a parte de simpática y con buena vibra, me dio varios consejos y me ayudó. Voy mejorando gracias Maribel. 😊"</p></div>
+          <div class="res-card"><p class="res-nombre">Francisca Juan Crespí</p><div class="res-stars">★★★★★</div><p class="res-text">"Acudí a ella por mucho dolor muscular en torso superior y al levantarme de la camilla estaba flotando. Muy buena profesional y muy agradable. Además preguntó cómo estaba al día siguiente, ¡un super detalle!"</p></div>
+        </div>
+      </div>
+      <div class="sep-wrap fi"><div class="sep"></div></div>
+    </section>
+
+    <!-- ══ PROCESO ══ -->
+    <section class="sec proceso" id="proceso" aria-labelledby="proc-title">
+      <div class="max">
+        <h2 class="sec-title fi" id="proc-title">Cómo Trabajamos</h2>
+        <div class="proceso-grid">
+          <div class="paso fi">
+            <div class="paso-num">📋</div>
+            <h3>Evaluación</h3>
+            <p>Exploración clínica detallada para identificar la causa raíz del problema.</p>
+          </div>
+          <div class="paso fi fi-d1">
+            <div class="paso-num">🎯</div>
+            <h3>Plan Personalizado</h3>
+            <p>Diseñamos un tratamiento específico para ti, no genérico.</p>
+          </div>
+          <div class="paso fi fi-d2">
+            <div class="paso-num">🔧</div>
+            <h3>Tratamiento Activo</h3>
+            <p>Combinamos terapia manual con ejercicios y readaptación.</p>
+          </div>
+          <div class="paso fi fi-d3">
+            <div class="paso-num">📈</div>
+            <h3>Seguimiento</h3>
+            <p>Te acompañamos en tu recuperación incluso después de las sesiones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ HORARIOS ══ -->
+    <section class="sec horarios" id="horarios" aria-labelledby="hor-title">
+      <div class="max">
+        <h2 class="sec-title sec-title-center fi" id="hor-title">Nuestros Horarios</h2>
+        <div class="hor-grid fi">
+          <div class="hor-card">
+            <p class="hor-day">Lunes</p>
+            <p class="hor-horas">9:30 – 20:00</p>
+          </div>
+          <div class="hor-card">
+            <p class="hor-day">Martes</p>
+            <p class="hor-horas">9:30 – 20:00</p>
+          </div>
+          <div class="hor-card">
+            <p class="hor-day">Miércoles</p>
+            <p class="hor-horas">9:00 – 17:00</p>
+          </div>
+          <div class="hor-card">
+            <p class="hor-day">Jueves</p>
+            <p class="hor-horas">9:00 – 17:00</p>
+          </div>
+          <div class="hor-card">
+            <p class="hor-day">Viernes</p>
+            <p class="hor-horas">9:30 – 18:00</p>
+          </div>
+        </div>
+        <p class="hor-note fi">* Cita previa recomendada · Sábado y domingo cerrado</p>
+      </div>
+    </section>
+
+    <!-- ══ UBICACIÓN ══ -->
+    <section class="sec ubicacion" id="ubicacion" aria-labelledby="ubic-title">
+      <div class="max">
+        <h2 class="sec-title fi" id="ubic-title">Dónde Estamos</h2>
+        <p class="ubic-sub fi">Clínica fácil de localizar y aparcar en el centro de Sa Pobla.</p>
+        <p class="ubic-dir fi">📍 Ronda Sud, 17 — 07420 Sa Pobla, Mallorca</p>
+        <div class="map-wrap fi">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3087!2d3.0167!3d39.7667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRonda+Sud+17+Sa+Pobla!5e0!3m2!1ses!2ses!4v1"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de Fisioterapia Maribel Estarellas en Sa Pobla, Mallorca"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONTACTO ══ -->
+    <section class="sec contacto" id="contacto" aria-labelledby="cont-title">
+      <div class="max">
+        <h2 class="sec-title fi" id="cont-title">Contacta con nosotros</h2>
+        <p class="cont-sub fi">Reserva tu cita directamente con Maribel</p>
+        <div class="cont-btns fi">
+          <a href="tel:+34620977365" class="cont-btn c-beige" aria-label="Llamar ahora">📞 Llamar ahora</a>
+          <a href="https://wa.me/34620977365" class="cont-btn c-white" target="_blank" rel="noopener" aria-label="WhatsApp">💬 WhatsApp</a>
+          <a href="https://www.instagram.com/fisioterapiamaribelestarellas" class="cont-btn c-ig" target="_blank" rel="noopener" aria-label="Instagram">📸 Instagram</a>
+        </div>
+        <p class="cont-hor fi">Lunes y Martes: 9:30–20:00 · Miércoles y Jueves: 9:00–17:00 · Viernes: 9:30–18:00</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="logo.png" alt="Logo Fisioterapia Maribel Estarellas" loading="lazy" />
+            <span class="footer-brand-name">FISIOTERAPIA MARIBEL ESTARELLAS</span>
+          </div>
+          <p class="footer-desc">Clínica de fisioterapia especializada en terapia manual en Sa Pobla, Mallorca. Más de 20 años acompañando a personas en su recuperación.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Horarios</h4>
+          <p>Lunes – Martes<br>9:30 – 20:00</p>
+          <p style="margin-top:8px;">Miércoles – Jueves<br>9:00 – 17:00</p>
+          <p style="margin-top:8px;">Viernes<br>9:30 – 18:00</p>
+          <p style="margin-top:8px;">Sábado y domingo: Cerrado</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p>Ronda Sud, 17<br>07420 Sa Pobla, Mallorca</p>
+          <p style="margin-top:8px;">620 977 365</p>
+          <a href="https://www.instagram.com/fisioterapiamaribelestarellas" target="_blank" rel="noopener" style="display:block;margin-top:8px;">@fisioterapiamaribelestarellas</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="yr"></span> FISIOTERAPIA MARIBEL ESTARELLAS · Sa Pobla, Mallorca</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ WA FLOTANTE ══ -->
+  <a href="https://wa.me/34620977365" class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Navbar scroll shadow
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // Hamburger menu
+    const ham = document.getElementById('hamburger');
+    const mob = document.getElementById('navMobile');
+    ham.addEventListener('click', () => {
+      const open = mob.classList.toggle('open');
+      ham.setAttribute('aria-expanded', open);
+    });
+    mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mob.classList.remove('open');
+      ham.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Carrusel reseñas — duplicar para loop infinito
+    const track = document.getElementById('carouselTrack');
+    track.innerHTML += track.innerHTML;
+
+    // Fade-in con Intersection Observer
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+    document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
